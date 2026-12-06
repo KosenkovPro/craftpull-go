@@ -14,7 +14,7 @@
   <p>
     <img src="https://img.shields.io/badge/Go-1.24%2B-00ADD8?logo=go&logoColor=white" alt="Go">
     <img src="https://img.shields.io/badge/GUI-Fyne%202.8-blue" alt="Fyne">
-    <img src="https://img.shields.io/badge/license-MIT%20%2F%20Apache--2.0-blue" alt="License">
+    <img src="https://img.shields.io/badge/license-MIT-blue" alt="License">
     <img src="https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20(Intel%20%2B%20Apple%20Silicon)-lightgrey" alt="Platforms">
   </p>
 </div>
@@ -74,7 +74,7 @@ The configuration file is **format-compatible with the Rust edition**: the same
 * **One-button program update** — the new version is found in the GitHub releases, downloaded,
   verified by SHA-256 and replaces the program file; the program then starts again. A check for
   a new version also runs at startup.
-* **Free license** — CraftPull is released under the dual `MIT / Apache-2.0` license; hovering the
+* **Free license** — CraftPull is released under the MIT license; hovering the
   line in the sidebar explains what it allows.
 
 ## Screens
@@ -276,4 +276,4 @@ scripts            build helpers
 
 ## License
 
-MIT / Apache-2.0 — see [LICENSE](LICENSE).
+MIT — see [LICENSE](LICENSE).

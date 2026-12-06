@@ -11,4 +11,4 @@ const Name = "CraftPull"
 const Subtitle = "менеджер релизов"
 
 // License — лицензия программы: показывается в интерфейсе.
-const License = "MIT / Apache-2.0"
+const License = "MIT"

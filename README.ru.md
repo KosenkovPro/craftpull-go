@@ -14,7 +14,7 @@
   <p>
     <img src="https://img.shields.io/badge/Go-1.24%2B-00ADD8?logo=go&logoColor=white" alt="Go">
     <img src="https://img.shields.io/badge/GUI-Fyne%202.8-blue" alt="Fyne">
-    <img src="https://img.shields.io/badge/license-MIT%20%2F%20Apache--2.0-blue" alt="License">
+    <img src="https://img.shields.io/badge/license-MIT-blue" alt="License">
     <img src="https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20(Intel%20%2B%20Apple%20Silicon)-lightgrey" alt="Платформы">
   </p>
 </div>
@@ -75,7 +75,7 @@ CraftPull — **настольный менеджер релизов для GitH
 * **Обновление самой программы в одно нажатие** — новая версия находится в релизах GitHub,
   скачивается, сверяется по SHA-256 и подменяет файл программы, после чего программа
   запускается заново. Проверка новой версии идёт и при запуске.
-* **Свободная лицензия** — программа выпускается под двойной лицензией `MIT / Apache-2.0`;
+* **Свободная лицензия** — программа выпускается под лицензией `MIT`;
   при наведении на строку в боковой панели появляется объяснение, что она разрешает.
 
 ## Снимки экрана
@@ -272,4 +272,4 @@ scripts            вспомогательные скрипты сборки
 
 ## Лицензия
 
-MIT / Apache-2.0 — см. [LICENSE](LICENSE).
+MIT — см. [LICENSE](LICENSE).
